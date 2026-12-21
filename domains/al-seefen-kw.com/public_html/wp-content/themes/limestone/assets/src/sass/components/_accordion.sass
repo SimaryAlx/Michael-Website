@@ -1,0 +1,80 @@
+/** ===== Accordion ===== **/
+.limestone-accordion
+	.accordion-item
+		transition: 0.3s
+		background-color: $color-light
+
+		&:not(:last-child)
+			margin-bottom: 15px
+
+		.accordion-header
+			color: $color-headline
+			+ffsw( $font-secondary, 16px, 500 )
+			line-height: 1.4
+			cursor: pointer
+			display: flex
+			justify-content: space-between
+			border-bottom: 1px solid transparent
+			padding: 20px 70px 20px 30px
+			position: relative
+
+			@include respond-below(c480)
+				padding: 15px 60px 15px 20px
+
+			.icons
+				position: absolute
+				right: 0
+				top: 0
+				width: 60px
+				height: 100%
+				background-color: $color-primary
+				color: $color-headline
+				display: flex
+				align-items: center
+				justify-content: center
+				transition: 0.5s
+
+				@include respond-below(c480)
+					width: 50px
+
+				span
+					position: absolute
+					right: 50%
+					top: 50%
+					transform: translate(50%, -50%)
+					transition: 0.3s
+					visibility: visible
+					opacity: 1
+
+				.icon-close
+					visibility: hidden
+					opacity: 0
+
+				.fas
+					font-family: "Font Awesome 5 Pro"
+					font-weight: 400
+
+			&.active-header
+				border-color: $color-border
+
+				.icons
+					background-color: transparent
+					color: $color-primary
+
+				.icon-close
+					visibility: visible
+					opacity: 1
+
+				.icon-open
+					visibility: hidden
+					opacity: 0
+
+		.accordion-content
+			padding: 25px 30px
+
+			p:last-of-type
+				margin: 0
+
+		&.active-accordion
+			background-color: $color-white
+			box-shadow: 0px 4px 60px rgba(0, 0, 0, 0.05)

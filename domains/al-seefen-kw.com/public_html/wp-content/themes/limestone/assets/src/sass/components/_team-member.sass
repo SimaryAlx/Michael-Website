@@ -1,0 +1,131 @@
+/** ===== Team Member ===== **/
+.limestone-team-members
+	+grid(4, 30px, 30px)
+
+	@include respond-below(xl)
+		grid-template-columns: repeat(3, 1fr)
+
+	@include respond-below(lg)
+		grid-template-columns: repeat(2, 1fr)
+
+	@include respond-below(md)
+		grid-template-columns: repeat(1, 1fr)
+
+.limestone-team-member
+	position: relative
+	z-index: 1
+	line-height: 1
+	transition: 0.3s
+
+	.member
+		&-info
+			position: relative
+			z-index: 1
+			transition: 0.3s
+
+		&-name
+			+fsw(20px, 600)
+			color: $color-headline
+			margin: 0 0 10px
+			text-transform: capitalize
+			transition: 0.3s
+
+			a
+				transition: none
+
+			a,
+			a:hover
+				color: inherit
+
+		&-title
+			+fsw(15px, 500)
+			text-transform: capitalize
+			transition: 0.3s
+			margin: 0
+
+		&-image
+			position: relative
+			z-index: 1
+			overflow: hidden
+			margin-bottom: 30px
+			transition: 0.3s
+
+			&::after
+				content: ""
+				position: absolute
+				left: 0
+				top: 0
+				width: 100%
+				height: 100%
+				z-index: 1
+				background-color: rgb(42, 44, 56, 0.7)
+				opacity: 0
+				visibility: hidden
+				transition: 0.3s
+
+	.social-links
+		position: absolute
+		z-index: 2
+		padding: 10px 20px
+		background-color: $color-primary
+		display: flex
+		align-items: center
+		justify-content: center
+		gap: 20px
+		visibility: visible
+		opacity: 0
+		transition: 0.4s
+
+		&.links-from-bottom
+			left: 30px
+			bottom: 0
+
+		&.links-from-top
+			left: 30px
+			top: 0
+
+		&.links-from-left
+			left: 0
+			top: 50%
+			transform: translateY(-50%)
+			flex-direction: column
+
+		&.links-from-right
+			right: 0
+			top: 50%
+			transform: translateY(-50%)
+			flex-direction: column
+
+		&.links-from-bottom-center
+			left: 50%
+			transform: translateX(-50%)
+			bottom: 0
+
+		a
+			font-size: 16px
+			color: $color-headline
+
+	&:hover
+		.member-image
+			&::after
+				opacity: 1
+				visibility: visible
+
+		.social-links
+			visibility: visible
+			opacity: 1
+
+			&.links-from-bottom
+				bottom: 20px
+
+			&.links-from-top
+				top: 20px
+
+			&.links-from-left
+				left: 20px
+
+			&.links-from-right
+				right: 20px
+
+			&.links-from-bottom-center
+				bottom: 20px

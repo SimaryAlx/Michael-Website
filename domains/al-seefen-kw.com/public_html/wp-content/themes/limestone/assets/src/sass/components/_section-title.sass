@@ -1,0 +1,48 @@
+/** ===== Section Title ===== **/
+.limestone-section-title
+	position: relative
+	line-height: 1
+	--line-gap: 20px
+	--icon-gap: 15px
+
+	.title
+		font-size: 45px
+		font-weight: 600
+		letter-spacing: -0.9px
+		margin: 0
+
+		@include respond-below(xl)
+			font-size: 38px
+
+		@include respond-below(lg)
+			font-size: 36px
+
+		@include respond-below(md)
+			font-size: 32px
+
+		@include respond-below(c480)
+			font-size: 28px
+
+		span
+			display: inline
+
+	.subtitle
+		+fsw( 16px, 500 )
+		line-height: 1.2
+		display: inline-flex
+		align-items: center
+		margin-bottom: 20px
+
+		.line
+			width: 2px
+			height: 20px
+			background-color: $color-primary
+			margin-right: var(--line-gap)
+
+		.icon
+			color: $color-body
+			margin-right: var(--icon-gap)
+			line-height: 1
+
+			.fas
+				+ffw( "Font Awesome 5 Pro", 400 )

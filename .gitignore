@@ -1,0 +1,23 @@
+# Database dump: over GitHub's 100 MB limit, holds customer data
+*.sql
+!domains/al-seefen-kw.com/public_html/wp-content/plugins/**/*.sql
+
+# Secrets: database password and WordPress keys
+domains/al-seefen-kw.com/public_html/wp-config.php
+
+# Suspected backdoor (encrypted payload run with eval) and DB admin tool
+domains/al-seefen-kw.com/public_html/in.php
+domains/al-seefen-kw.com/public_html/key.inc.php
+domains/al-seefen-kw.com/public_html/adminer.php
+# Copies of the same three files were found in uploads/2025/01; uploads should never hold PHP
+domains/al-seefen-kw.com/public_html/wp-content/uploads/**/*.php
+
+# Logs, private downloads, caches and temp folders
+*.log
+error_log
+domains/al-seefen-kw.com/public_html/wp-content/uploads/wc-logs/
+domains/al-seefen-kw.com/public_html/wp-content/uploads/woocommerce_uploads/
+domains/al-seefen-kw.com/public_html/wp-content/litespeed/
+domains/al-seefen-kw.com/public_html/wp-content/cache/
+domains/al-seefen-kw.com/public_html/wp-content/upgrade/
+domains/al-seefen-kw.com/public_html/wp-content/upgrade-temp-backup/

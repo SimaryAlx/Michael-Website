@@ -1,0 +1,245 @@
+/** ===== Iconic IMage Card ===== **/
+.limestone-iconic-image-card
+	position: relative
+	z-index: 1
+	line-height: 1
+	--image-width: 100%
+	--image-height: 320px
+	--icon-space: 30px
+
+	&,
+	.image img,
+	.image::before,
+	.content,
+	.content::before,
+	.title,
+	.subtitle,
+	.description,
+	.icon
+		transition: 0.3s
+
+	.title
+		a
+			transition: none
+
+		a,
+		a:hover
+			color: inherit
+
+	.description
+		margin: 0
+		+fsw(16px, 400)
+		line-height: 1.85
+		color: $color-body
+
+	.read-more
+		+inline-flex-center()
+		+ffsw( $font-secondary, 14px, 600 )
+		line-height: 1.2
+		color: $color-body
+		margin-top: 20px
+
+		&:hover
+			color: $color-primary
+
+		&.icon-left
+			flex-direction: row-reverse
+
+			.read-more-icon
+				margin-right: 8px
+
+		&.icon-right
+			.read-more-icon
+				margin-left: 8px
+
+	.image
+		overflow: hidden
+
+		img
+			width: var(--image-width)
+			height: var(--image-height)
+			object-fit: cover
+			object-position: center
+
+	.icon
+		color: $color-primary
+		line-height: 0.5
+
+		img
+			width: 55px
+			height: 55px
+			object-fit: cover
+			object-position: center
+
+	&:hover
+		.image img
+			transform: scale(1.1)
+
+	&.design-one
+		--image-width: 300px
+		--image-height: 215px
+		display: flex
+		align-items: center
+		padding: 10px
+		box-shadow: 0px 4px 60px rgba(0, 0, 0, 0.07)
+
+		@include respond-below(c1350)
+			--image-width: 275px
+
+		@include respond-below(lg)
+			--icon-space: 25px
+
+		@include respond-below(md)
+			flex-direction: column
+			align-items: flex-start
+			--image-width: 100%
+
+		.image
+			flex: 0 0 auto
+
+			@include respond-below(md)
+				width: 100%
+
+		.content
+			margin-left: 40px
+			flex-grow: 1
+
+			@include respond-below(md)
+				margin-left: 0
+				padding: 35px
+
+		.icon
+			font-size: 55px
+			margin-bottom: var(--icon-space)
+
+			@include respond-below(lg)
+				font-size: 42px
+
+		.title
+			+fsw(20px, 600)
+			margin: 0 0 10px
+
+	&.design-two
+		display: flex
+		flex-direction: column-reverse
+
+		@include respond-below(c480)
+			--icon-space: 25px
+
+		.image
+			flex: 0 0 100%
+			margin: -150px 0 0
+
+		.content
+			position: relative
+			z-index: 2
+			margin: 0 30px
+			padding: 25px 40px
+			background-color: $color-white
+
+			@include respond-below(xl)
+				padding: 25px 30px
+
+			@include respond-below(c480)
+				margin: 0 20px
+
+		.icon
+			font-size: 45px
+			margin-right: var(--icon-space)
+
+			@include respond-below(c480)
+				margin-right: 0
+				margin-bottom: var(--icon-space)
+
+		.title
+			display: flex
+			align-items: center
+			+fsw(22px, 600)
+			margin: 0 0 20px
+			padding: 0 0 25px
+			border-bottom: 1px solid $color-border
+
+			@include respond-below(xl)
+				font-size: 20px
+
+			@include respond-below(c480)
+				flex-direction: column
+				align-items: flex-start
+
+		&:hover
+			.content
+				background-color: #e65a11
+
+			.icon,
+			.title,
+			.description,
+			.read-more
+				color: $color-white
+
+			.title
+				border-color: $color-white
+
+	&.design-three
+		--image-height: 270px
+
+		@include respond-below(xl)
+			--image-height: 250px
+
+		@include respond-below(c480)
+			--image-height: 220px
+			--icon-space: 25px
+
+		.image
+			margin: 0 30px -50px
+			position: relative
+			z-index: 2
+
+			@include respond-below(xl)
+				margin: 0 25px -50px
+
+		.content
+			padding: 90px 50px 40px
+			background-color: $color-white
+			box-shadow: 0px 4px 60px rgba(0, 0, 0, 0.07)
+			border: 1px solid transparent
+
+			@include respond-below(xl)
+				padding: 90px 35px 40px
+
+		.icon
+			font-size: 55px
+			margin-right: var(--icon-space)
+
+			@include respond-below(lg)
+				font-size: 48px
+
+			@include respond-below(c480)
+				margin-right: 0
+				margin-bottom: var(--icon-space)
+
+		.title
+			display: flex
+			align-items: center
+			+fsw(22px, 600)
+			margin: 0 0 30px
+			padding: 0 0 35px
+			border-bottom: 1px solid $color-border
+
+			@include respond-below(xl)
+				font-size: 20px
+
+			@include respond-below(c480)
+				flex-direction: column
+				align-items: flex-start
+
+		.read-more
+			+ffsw( $font-secondary, 14px, 500 )
+			line-height: 1
+			padding: 14px 30px
+			color: $color-headline
+			background-color: $color-secondary
+			margin-top: 35px
+
+		&:hover
+			.content
+				border-color: $color-dark

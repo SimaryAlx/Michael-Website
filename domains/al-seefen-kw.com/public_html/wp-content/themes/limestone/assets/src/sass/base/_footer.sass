@@ -1,0 +1,130 @@
+/** ===== Footer ===== **/
+.site-footer
+	margin-top: auto
+
+	&.default-footer
+		background-color: $color-dark
+
+	.footer-widgets
+		padding: 80px 0
+
+		.footer-widget-wrap
+			display: grid
+			grid-template-columns: repeat(4, 1fr)
+			grid-column-gap: 30px
+			grid-row-gap: 50px
+			align-items: flex-start
+
+			@include respond-below(lg)
+				grid-template-columns: repeat(2, 1fr)
+
+			@include respond-below(md)
+				grid-template-columns: repeat(1, 1fr)
+
+		.widget-title
+			padding: 0
+			border: none
+			color: $color-white
+			font-size: 22px
+			margin: 0 0 35px
+
+		.widget
+			margin: 0
+
+			&,
+			a
+				color: $color-footer
+
+			a:hover,
+			.widget-title a
+				color: $color-white
+
+			table,
+			th,
+			td
+				border-color: rgba(255, 255, 255, 0.1)
+
+			th,
+			.wp-caption-text
+				color: $color-white
+
+			&.widget_block .wp-block-categories,
+			&.widget_block .wp-block-archives,
+			&.widget_categories,
+			&.widget_archive
+				li
+					color: $color-footer
+
+					a::before
+						color: $color-white
+
+			&.widget_calendar
+				.wp-calendar-nav a
+					color: $color-white
+
+			&.widget_block .wp-block-latest-comments,
+			&.widget_recent_comments
+				.comment-author-link a
+					color: $color-white
+
+			&.widget_rss li a.rsswidget
+				color: $color-white
+
+			&.widget_tag_cloud .tagcloud a
+				color: $color-footer
+				border: 1px solid rgba(255, 255, 255, 0.1)
+				background-color: transparent
+
+				&:hover
+					color: $color-headline
+					border-color: $color-secondary
+					background-color: $color-secondary
+
+			&.limestone-wp-recent-posts
+				.post-title
+					a
+						color: $color-white
+
+			&.limestone-wp-cta
+				background-color: $color-headline
+
+				.limestone-button
+					color: $color-white
+
+	.footer-copyright
+		font-size: 16px
+		padding: 25px 0
+		text-align: center
+		background-color: #1F212C
+
+		p
+			margin: 0
+			color: $color-footer
+
+/** ===== Grid Line ===== **/
+.limestone-grid-lines
+	position: absolute
+	z-index: -1
+	width: 100%
+	height: 100%
+	top: 0
+	left: 0
+
+	span
+		position: absolute
+		z-index: 1
+		width: 1px
+		height: 100%
+		background-color: rgba(0, 0, 0, 0.07)
+
+		&:nth-child(1)
+			left: 20%
+
+		&:nth-child(2)
+			left: 40%
+
+		&:nth-child(3)
+			left: 60%
+
+		&:nth-child(4)
+			left: 80%
