@@ -10,11 +10,12 @@
     function targetFor(path) {
       try { path = decodeURIComponent(path); } catch (e) {}
       var rules = [
+        [/^\/en(\/|$)/, '/en/'],
         [/تواصل-معنا/, '/#contact'],
         [/عن-الشركة|افضل-شركة/, '/#about'],
         [/مشاريعنا/, '/#projects'],
         [/خدمات|عزل|ارضيات|الأرضيات|للارضيات|الارضيات|الايبوكسي|الإيبوكسي/, '/#services'],
-        [/المدونة|^\/(en|ar)(\/|$)/, '/']
+        [/المدونة|^\/ar(\/|$)/, '/']
       ];
       for (var i = 0; i < rules.length; i++) if (rules[i][0].test(path)) return rules[i][1];
       return null;
