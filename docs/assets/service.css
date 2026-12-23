@@ -29,6 +29,10 @@ header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96
 .nav nav a { text-decoration: none; font-weight: 500; color: var(--ink); }
 .nav nav a:hover { color: var(--red); }
 
+.nav nav { margin-inline-start: auto; }
+.lang { margin-inline-start: auto; font-weight: 700; text-decoration: none; color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 6px 16px; }
+.lang:hover { color: var(--red); border-color: var(--red); }
+
 .intro { background: var(--ink); color: #d6dae3; }
 .intro h1 { color: #fff; }
 .intro-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
@@ -36,7 +40,7 @@ header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.96
 .crumbs { font-size: .95rem; color: #aab1c0; }
 
 .uses { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
-.uses li { padding: 16px 20px; border: 1px solid var(--line); border-right: 3px solid var(--red); border-radius: 10px; font-weight: 500; color: var(--ink); }
+.uses li { padding: 16px 20px; border: 1px solid var(--line); border-inline-start: 3px solid var(--red); border-radius: 10px; font-weight: 500; color: var(--ink); }
 .steps { list-style: none; counter-reset: s; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 .steps li { counter-increment: s; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
 .steps li::before { content: counter(s); color: var(--red); font-weight: 800; font-size: 1.6rem; }
