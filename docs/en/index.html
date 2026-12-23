@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Al Seefen | Flooring Solutions in Kuwait</title>
+  <meta name="description" content="Al Seefen Co. for Construction: concrete flooring, epoxy flooring, roof insulation and self-leveling floors in Kuwait.">
+  <link rel="alternate" hreflang="ar" href="https://al-seefen-kw.com/">
+  <link rel="alternate" hreflang="en" href="https://al-seefen-kw.com/en/">
+  <meta property="og:title" content="Al Seefen | Flooring Solutions in Kuwait">
+  <meta property="og:description" content="Concrete flooring, epoxy flooring, roof insulation and self-leveling floors in Kuwait.">
+  <meta property="og:image" content="https://al-seefen-kw.com/assets/hero.jpg">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #121826;
+      --ink-2: #1d2536;
+      --text: #3b4252;
+      --muted: #6b7280;
+      --line: #e6e8ec;
+      --bg-soft: #f5f6f8;
+      --red: #d62839;
+      --red-dark: #b51f2f;
+      --green: #1fa855;
+      --radius: 14px;
+      --wrap: 1140px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Tajawal", "Segoe UI", Tahoma, sans-serif;
+      color: var(--text);
+      line-height: 1.8;
+      font-size: 17px;
+      background: #fff;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; }
+    h1, h2, h3 { color: var(--ink); line-height: 1.35; margin: 0 0 .5em; }
+    h1 { font-size: clamp(2rem, 4.5vw, 3.1rem); font-weight: 800; }
+    h2 { font-size: clamp(1.6rem, 3.2vw, 2.3rem); font-weight: 800; }
+    h3 { font-size: 1.2rem; font-weight: 700; }
+    p { margin: 0 0 1em; }
+    .wrap { width: min(100% - 40px, var(--wrap)); margin-inline: auto; }
+    section { padding: 88px 0; scroll-margin-top: 70px; }
+    .eyebrow {
+      display: inline-block;
+      color: var(--red);
+      font-weight: 700;
+      font-size: .95rem;
+      margin-bottom: 10px;
+    }
+    .eyebrow::before { content: ""; display: inline-block; width: 26px; height: 3px; background: var(--red); vertical-align: middle; margin-left: 10px; border-radius: 2px; }
+    .section-head { max-width: 680px; margin-bottom: 44px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 13px 26px; border-radius: 999px;
+      font-weight: 700; text-decoration: none; font-size: 1rem;
+      transition: background .2s, transform .2s;
+      border: 2px solid transparent;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn svg { width: 20px; height: 20px; flex: none; }
+    .btn-red { background: var(--red); color: #fff; }
+    .btn-red:hover { background: var(--red-dark); }
+    .btn-wa { background: var(--green); color: #fff; }
+    .btn-wa:hover { background: #188f47; }
+    .btn-ghost { border-color: rgba(255,255,255,.55); color: #fff; }
+    .btn-ghost:hover { background: rgba(255,255,255,.1); }
+
+    /* Header */
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(255,255,255,.96);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 72px; }
+    .nav .logo img { height: 38px; width: auto; }
+    .nav nav { display: flex; gap: 28px; }
+    .nav nav a { text-decoration: none; font-weight: 500; color: var(--ink); }
+    .nav nav a:hover { color: var(--red); }
+    .nav .btn { padding: 9px 20px; }
+
+    .nav nav { margin-inline-start: auto; }
+    .lang { margin-inline-start: auto; font-weight: 700; text-decoration: none; color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 6px 16px; }
+    .lang:hover { color: var(--red); border-color: var(--red); }
+
+    /* Hero */
+    .hero { background: var(--ink); color: #d6dae3; padding: 0; overflow: hidden; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; align-items: stretch; min-height: 560px; }
+    .hero-text { padding: 90px 0 90px 40px; align-self: center; }
+    .hero h1 { color: #fff; }
+    .hero p { font-size: 1.12rem; max-width: 560px; }
+    .hero .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+    .hero-img { position: relative; margin-left: calc((100vw - min(100vw - 40px, var(--wrap))) / -2); }
+    .hero-img img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+    .hero-img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to left, var(--ink) 0%, rgba(18,24,38,0) 35%); }
+
+    /* Stats */
+    .stats { padding: 0; background: var(--ink-2); }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .stat { padding: 34px 20px; text-align: center; border-left: 1px solid rgba(255,255,255,.08); }
+    .stat:last-child { border-left: 0; }
+    .stat b { display: block; color: #fff; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; direction: ltr; }
+    .stat span { color: #aab1c0; font-size: .95rem; }
+
+    /* About */
+    .about-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 56px; align-items: center; }
+    .about-img { border-radius: var(--radius); overflow: hidden; aspect-ratio: 4 / 4.3; }
+    .about-img img { width: 100%; height: 100%; object-fit: cover; }
+    .mv { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 28px; }
+    .mv div { background: var(--bg-soft); border-radius: var(--radius); padding: 22px; border-top: 3px solid var(--red); }
+    .mv h3 { margin-bottom: 6px; }
+    .mv p { margin: 0; font-size: .98rem; }
+
+    /* Services */
+    .services { background: var(--bg-soft); }
+    .svc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
+    .svc { background: #fff; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); display: flex; flex-direction: column; }
+    .svc img { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; }
+    .svc div { padding: 24px 26px 28px; }
+    .svc p { margin: 0; }
+
+    /* Why us */
+    .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+    .checks { list-style: none; padding: 0; margin: 0; }
+    .checks li { position: relative; padding: 12px 40px 12px 0; border-bottom: 1px solid var(--line); font-weight: 500; color: var(--ink); }
+    .checks li::before {
+      content: ""; position: absolute; right: 0; top: 15px; width: 24px; height: 24px; border-radius: 50%;
+      background: var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center / 14px no-repeat;
+    }
+    .values { display: grid; gap: 16px; }
+    .values div { display: flex; gap: 16px; align-items: center; padding: 20px 22px; border-radius: var(--radius); background: var(--ink); color: #c9ceda; }
+    .values b { color: #fff; font-size: 1.15rem; min-width: 80px; }
+
+    /* Projects */
+    .projects { background: var(--bg-soft); }
+    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .gallery img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 10px; }
+
+    /* CTA */
+    .cta { background: var(--red); color: #ffe3e6; padding: 64px 0; }
+    .cta .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+    .cta h2 { color: #fff; margin: 0; }
+    .cta p { margin: 0 0 4px; }
+    .cta .btn { background: #fff; color: var(--red); }
+
+    /* Contact */
+    .contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .card { border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
+    .card h3 { display: flex; align-items: center; gap: 10px; }
+    .card h3 svg { width: 22px; height: 22px; color: var(--red); }
+    .card a { text-decoration: none; font-weight: 700; color: var(--ink); }
+    .card a:hover { color: var(--red); }
+    .card .ltr { direction: ltr; unicode-bidi: embed; display: inline-block; }
+    .contact .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+
+    /* Footer */
+    footer { background: var(--ink); color: #9aa2b2; padding: 36px 0; font-size: .95rem; }
+    footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; padding-left: 70px; }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    .foot-links a { color: #fff; text-decoration: none; }
+    footer img { height: 32px; width: auto; filter: invert(1); }
+
+    /* WhatsApp float + mobile bar */
+    .wa-float {
+      position: fixed; left: 22px; bottom: 22px; z-index: 30;
+      width: 58px; height: 58px; border-radius: 50%;
+      background: var(--green); color: #fff; display: grid; place-items: center;
+      box-shadow: 0 8px 24px rgba(0,0,0,.2);
+    }
+    .wa-float svg { width: 30px; height: 30px; }
+    .mobile-bar { display: none; }
+
+    @media (max-width: 900px) {
+      section { padding: 64px 0; }
+      .nav nav { display: none; }
+      .hero-grid, .about-grid, .why-grid { grid-template-columns: 1fr; gap: 36px; }
+      .hero-text { padding: 56px 0 8px; }
+      .hero-img { margin: 0 -20px; height: 300px; }
+      .hero-img img { object-position: center 12%; }
+      .hero-img::after { background: linear-gradient(to bottom, var(--ink) 0%, rgba(18,24,38,0) 40%); }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .stat:nth-child(2) { border-left: 0; }
+      .stat:nth-child(-n+2) { border-bottom: 1px solid rgba(255,255,255,.08); }
+      .about-img { aspect-ratio: 16 / 10; }
+      .svc-grid, .contact-grid { grid-template-columns: 1fr; }
+      .gallery { grid-template-columns: repeat(2, 1fr); }
+      .wa-float { display: none; }
+      footer .wrap { padding-left: 0; }
+      .mobile-bar {
+        display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+        position: fixed; inset: auto 0 0 0; z-index: 30;
+        padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+        background: #fff; border-top: 1px solid var(--line);
+      }
+      .mobile-bar .btn { justify-content: center; padding: 12px 10px; }
+      body { padding-bottom: 76px; }
+    }
+    @media (max-width: 520px) {
+      .nav .btn { display: none; }
+      .mv { grid-template-columns: 1fr; }
+    }
+    /* Left-to-right adjustments */
+    .eyebrow::before { margin-left: 0; margin-right: 10px; }
+    .stat { border-left: 0; border-right: 1px solid rgba(255,255,255,.08); }
+    .stat:last-child { border-right: 0; }
+    .checks li { padding: 12px 0 12px 40px; }
+    .checks li::before { right: auto; left: 0; }
+    .wa-float { left: auto; right: 22px; }
+    @media (min-width: 901px) {
+      .hero-text { padding: 90px 40px 90px 0; }
+      .hero-img { margin-left: 0; margin-right: calc((100vw - min(100vw - 40px, var(--wrap))) / -2); }
+      .hero-img::after { background: linear-gradient(to right, var(--ink) 0%, rgba(18,24,38,0) 35%); }
+      footer .wrap { padding-left: 0; padding-right: 70px; }
+    }
+    @media (max-width: 900px) { .stat:nth-child(2) { border-right: 0; } }
+  </style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm18 2-10 7L2 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0Z M12 13a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Home page"><img src="../assets/logo.png" alt="Al Seefen Co. for Construction" width="361" height="48"></a>
+    <nav aria-label="Menu">
+      <a href="#about">About us</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact us</a>
+    </nav>
+    <a class="lang" href="../" lang="ar" hreflang="ar">العربية</a>
+    <a class="btn btn-red" href="tel:+96599572249"><svg><use href="#i-phone"/></svg>Call us</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow">Advanced flooring solutions in Kuwait</span>
+        <h1>Al Seefen: your partner in building the floors you want</h1>
+        <p>A Kuwaiti company specialising in concrete flooring, epoxy flooring, roof insulation and self-leveling, with international standards, professional crews and clear timelines.</p>
+        <div class="actions">
+          <a class="btn btn-wa" href="https://wa.me/96599572249?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20a%20flooring%20project." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Ask us on WhatsApp</a>
+          <a class="btn btn-ghost" href="#services">Services</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="../assets/hero.jpg" alt="Al Seefen engineer on site" width="1024" height="1024">
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Figures">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>15+</b><span>years of flooring experience</span></div>
+      <div class="stat"><b>1,000,000+</b><span>m² of floors completed</span></div>
+      <div class="stat"><b>40+</b><span>successful projects</span></div>
+      <div class="stat"><b>15+</b><span>global partners and suppliers</span></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-img"><img src="../assets/about.jpg" alt="Glossy epoxy floor in a warehouse" width="659" height="703" loading="lazy"></div>
+      <div>
+        <span class="eyebrow">About us</span>
+        <h2>Al Seefen, advanced flooring solutions in Kuwait</h2>
+        <p>Al Seefen is a Kuwaiti company specialising in advanced flooring solutions. We provide high-quality flooring systems that combine durability, precision and international standards, with professional crews and clear timelines.</p>
+        <div class="mv">
+          <div><h3>Our mission</h3><p>We transform spaces with world-class floors that combine durability, safety and beauty, and that are built to last.</p></div>
+          <div><h3>Our vision</h3><p>To be Kuwait's leading flooring company, known for innovation and quality.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2>Complete flooring solutions to international standards</h2>
+      </div>
+      <div class="svc-grid">
+        <article class="svc">
+          <img src="../assets/svc-concrete.jpg" alt="Pouring a concrete floor" width="800" height="400" loading="lazy">
+          <div>
+            <h3><a href="concrete-flooring/">Concrete flooring</a></h3>
+            <p>Strong, level concrete floors poured and finished for factories, warehouses, car parks, and commercial and residential projects, with modern equipment and an experienced crew.</p>
+          </div>
+        </article>
+        <article class="svc">
+          <img src="../assets/svc-epoxy.jpg" alt="Installing an epoxy floor" width="800" height="304" loading="lazy">
+          <div>
+            <h3><a href="epoxy-flooring/">Epoxy flooring</a></h3>
+            <p>Industrial, commercial, decorative and anti-static epoxy. A glossy, easy-to-clean surface that resists loads, oils and chemicals and lasts for years.</p>
+          </div>
+        </article>
+        <article class="svc">
+          <img src="../assets/svc-insulation.jpg" alt="Insulating a building roof" width="800" height="304" loading="lazy">
+          <div>
+            <h3><a href="roof-insulation/">Roof insulation</a></h3>
+            <p>Thermal insulation and waterproofing, including spray-applied systems, that protect the building from heat and leaks, cut energy use and extend its life.</p>
+          </div>
+        </article>
+        <article class="svc">
+          <img src="../assets/svc-selflevel.jpg" alt="Self-leveling a floor" width="800" height="400" loading="lazy">
+          <div>
+            <h3><a href="self-leveling/">Self-leveling floors</a></h3>
+            <p>A self-leveling layer that gives the floor a smooth, precisely level surface, ready for the final finish or an epoxy coat.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap why-grid">
+      <div>
+        <span class="eyebrow">Why us</span>
+        <h2>Why choose Al Seefen?</h2>
+        <p>We provide advanced flooring solutions that combine quality, experience and international standards.</p>
+        <ul class="checks">
+          <li>Fully focused on flooring</li>
+          <li>Certified international flooring systems</li>
+          <li>Highly experienced technical and site teams</li>
+          <li>A strong record with prominent clients in Kuwait</li>
+          <li>Modern equipment and techniques for top-quality work</li>
+        </ul>
+      </div>
+      <div class="values">
+        <div><b>Quality</b><span>Premium materials and systems</span></div>
+        <div><b>Integrity</b><span>Transparent, reliable service</span></div>
+        <div><b>Commitment</b><span>Precise work, delivered on time</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">From our sites</span>
+        <h2>Successful projects, lasting quality</h2>
+      </div>
+      <div class="gallery">
+        <img src="../assets/work-1.jpg" alt="Warehouse frame before the floor is poured" width="600" height="800" loading="lazy">
+        <img src="../assets/work-2.jpg" alt="Pumping concrete at sunset" width="600" height="800" loading="lazy">
+        <img src="../assets/work-3.jpg" alt="Al Seefen crew during a pour" width="600" height="800" loading="lazy">
+        <img src="../assets/work-4.jpg" alt="Pouring a concrete slab" width="800" height="600" loading="lazy">
+        <img src="../assets/work-5.jpg" alt="Machine-finishing a concrete floor" width="600" height="800" loading="lazy">
+        <img src="../assets/work-6.jpg" alt="Pouring an outdoor floor" width="800" height="600" loading="lazy">
+        <img src="../assets/work-7.jpg" alt="Car park floor" width="600" height="800" loading="lazy">
+        <img src="../assets/work-8.jpg" alt="Pouring a floor on site" width="600" height="800" loading="lazy">
+        <img src="../assets/work-9.jpg" alt="Cutting joints in a concrete floor" width="600" height="800" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <div>
+        <p>Need advice on your project?</p>
+        <h2>Your next project starts with Al Seefen</h2>
+      </div>
+      <a class="btn" href="https://wa.me/96599572249" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Contact us now</a>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact us</span>
+        <h2>Tell us about your project</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="card">
+          <h3><svg><use href="#i-phone"/></svg>Phone</h3>
+          <a class="ltr" href="tel:+96599572249">+965 9957 2249</a><br>
+          <a class="ltr" href="tel:+96551203009">+965 5120 3009</a>
+        </div>
+        <div class="card">
+          <h3><svg><use href="#i-mail"/></svg>Email</h3>
+          <a href="mailto:alseefen.co@gmail.com">alseefen.co@gmail.com</a>
+        </div>
+        <div class="card">
+          <h3><svg><use href="#i-pin"/></svg>Address</h3>
+          <p>Hawalli, Block 2, Othman Street, Satellite Complex, First Floor, Office 16</p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=%D9%85%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D9%84%D8%A7%D9%8A%D8%AA%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D8%AB%D9%85%D8%A7%D9%86%20%D8%AD%D9%88%D9%84%D9%8A%20%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA" target="_blank" rel="noopener">Open in Maps →</a>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn btn-wa" href="https://wa.me/96599572249" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+        <a class="btn btn-red" href="tel:+96599572249"><svg><use href="#i-phone"/></svg>Call now</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="../assets/logo.png" alt="Al Seefen Co. for Construction" width="361" height="48">
+    <div class="foot-links"><a href="#about">About us</a> <a href="#services">Services</a> <a href="#projects">Projects</a> <a href="#contact">Contact us</a></div>
+    <span>© <span id="year">2026</span> Al Seefen Co. for Construction. All rights reserved.</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/96599572249" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<div class="mobile-bar">
+  <a class="btn btn-wa" href="https://wa.me/96599572249" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+  <a class="btn btn-red" href="tel:+96599572249"><svg><use href="#i-phone"/></svg>Call</a>
+</div>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
